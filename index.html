@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Freelancing Tech Academy Registration</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="card">
+
+    <!-- =========================
+         PAGE 1: REGISTRATION
+    ========================== -->
+    <section id="registration" class="page active">
+
+      <h1>Freelancing Tech Academy Registration</h1>
+
+      <p class="subtitle">
+        Complete the registration form to continue.
+      </p>
+
+      <form id="registrationForm">
+
+        <label>
+          Name <span>*</span>
+          <input
+            type="text"
+            name="name"
+            placeholder="Enter your name"
+            required
+          >
+        </label>
+
+        <label>
+          Age <span>*</span>
+          <input
+            type="number"
+            name="age"
+            min="1"
+            max="120"
+            placeholder="Enter your age"
+            required
+          >
+        </label>
+
+        <label>
+          Address <span>*</span>
+          <textarea
+            name="address"
+            rows="3"
+            placeholder="Enter your address"
+            required
+          ></textarea>
+        </label>
+
+        <label>
+          Qualification <span>*</span>
+          <input
+            type="text"
+            name="qualification"
+            placeholder="Enter your qualification"
+            required
+          >
+        </label>
+
+        <label>
+          Gmail / Email <span>*</span>
+          <input
+            type="email"
+            name="email"
+            placeholder="Enter your Gmail or email"
+            required
+          >
+        </label>
+
+        <label>
+          Occupation
+          <small>(Optional)</small>
+
+          <input
+            type="text"
+            name="occupation"
+            placeholder="Enter your occupation"
+          >
+        </label>
+
+        <button type="submit">
+          Register
+        </button>
+
+      </form>
+
+    </section>
+
+
+    <!-- =========================
+         PAGE 2: VIDEO
+    ========================== -->
+    <section id="videoPage" class="page">
+
+      <h2>Watch the Video</h2>
+
+      <p>
+        Please watch the complete video to continue.
+      </p>
+
+      <video
+        id="webinarVideo"
+        controls
+        controlsList="nodownload noplaybackrate"
+        disablePictureInPicture
+      >
+
+        <source
+          src="video.webm"
+          type="video/webm"
+        >
+
+        Your browser does not support video playback.
+
+      </video>
+
+      <p id="videoNote" class="note">
+        The Continue button will appear after the video finishes.
+      </p>
+
+      <button
+        id="continueBtn"
+        class="hidden"
+      >
+        Continue
+      </button>
+
+    </section>
+
+
+    <!-- =========================
+         PAGE 3: PAYMENT / QR
+    ========================== -->
+    <section id="paymentPage" class="page">
+
+      <h2>Upcoming Webinar</h2>
+
+      <div class="price">
+        ₹199/-
+      </div>
+
+      <p class="paymentText">
+        To register for the upcoming webinar
+      </p>
+
+      <img
+        id="qrCode"
+        src="qr-code.png"
+        alt="Payment QR Code"
+      >
+
+      <p class="note">
+        Scan the QR code to complete your registration.
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
